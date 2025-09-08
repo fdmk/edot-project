@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6428","test_login_esuite","tests","2025-09-07","passed","2025-09-07","","WEB001_Login","",""
+"","9620","test_login","tests","2025-09-07","passed","2025-09-07","","WEB001_Login","",""
+"","10004","test_create_company","tests","2025-09-07","passed","2025-09-07","","WEB002_CreateCompany","",""
